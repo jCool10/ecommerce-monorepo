@@ -1,0 +1,10 @@
+// Prisma schema cho <%= className %>
+generator client {
+  provider = "prisma-client-js"
+  output   = "../../node_modules/@prisma/client-<%= name %>"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DB_<%= name.replace('-', '_').toUpperCase() %>_URL")
+}

@@ -1,0 +1,7 @@
+packages:
+  - 'packages/*'
+  - 'libs/shared/*'
+  - 'libs/backend/*'
+  - 'tools/*'
+  - 'apps/backend/*'
+autoInstallPeers: true

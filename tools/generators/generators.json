@@ -1,0 +1,9 @@
+{
+  "generators": {
+    "clean-service": {
+      "factory": "./custom-generators/src/generators/clean-service/clean-service",
+      "schema": "./custom-generators/src/generators/clean-service/schema.json",
+      "description": "clean-service generator"
+    }
+  }
+}
